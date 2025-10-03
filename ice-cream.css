@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F0F8FF;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+main {
+    background-color: white;
+    width: 70%;
+    margin: 0 auto 1rem auto;
+    padding: 0 1rem 2rem 1rem;
+    border: none;
+    border-radius: .25rem;
+}
+
+button {
+    border: none;
+    background-color: #4CAF50;
+    border-color: #4CAF50;
+    padding: .5rem .75rem;
+    border-radius: .25rem;
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+    text-align: center;
+    width:100%;
+}
+
+input[type="text"], input[type="email"], textarea, select {
+    width: 100%;
+    border: 1px solid #ced4da;
+    border-radius: .25rem;
+    margin: 0rem 0rem 1rem 0rem;
+    padding: .75rem;
+}
+
+h1 {
+    text-align: center;
+}
+
+legend {
+    color:#4CAF50;
+    font-size: 1.25rem;
+    padding-left: 0.5rem;
+    width: 100%;
+}
+
+.legend-header {
+    text-align: center;
+}
+
+fieldset {
+    border: 1px solid darkgreen;
+    padding: 1rem;
+    margin-bottom: 1.25rem;
+}
